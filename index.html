@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ERLYS Global Lda — Transformando ideias em resultados digitais</title>
+  <meta name="description" content="ERLYS Global Lda — Empresa digital especializada em infoprodutos, automação e consultoria com integração de IA. Bilingue PT/EN." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <style>
+    :root{--accent:#0A3D62;--accent-2:#1B4F72;--muted:#6b7280;--bg:#f8fafc;--card:#ffffff;--radius:14px;--maxw:1100px;font-family:Inter,system-ui,Arial;}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:#0b1220;line-height:1.5}
+    .container{width:92%;max-width:var(--maxw);margin:0 auto}
+    header{padding:18px 0;background:linear-gradient(90deg,var(--card),#fcfeff);box-shadow:0 6px 20px rgba(10,61,98,0.04)}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;padding:40px 0;align-items:center}
+    .hero .left h1{font-size:28px;margin:0;color:var(--accent)}
+    .cta{margin-top:14px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+    .btn-outline{border:2px solid var(--accent);color:var(--accent);background:transparent}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(11,17,32,0.04)}
+    footer{padding:24px 0;color:var(--muted)}
+    .lang-switch{background:transparent;border:1px solid #e6eef6;padding:6px 10px;border-radius:10px;cursor:pointer}
+    @media(min-width:900px){.hero{grid-template-columns:1fr 420px}.hero .left h1{font-size:36px}}
+    form input, form textarea{width:100%;padding:10px;border:1px solid #e6eef6;border-radius:8px;margin-top:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">EG</div>
+        <div>
+          <div style="font-weight:800">ERLYS Global Lda</div>
+          <div style="font-size:12px;color:var(--muted);">Transformando ideias em resultados digitais</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <nav aria-label="Main navigation">
+          <a href="#home" data-i18n="nav_home">Início</a>
+          <a href="#services" data-i18n="nav_services">Serviços</a>
+          <a href="#products" data-i18n="nav_products">Produtos</a>
+          <a href="#about" data-i18n="nav_about">Sobre</a>
+          <a href="#contact" data-i18n="nav_contact">Contactos</a>
+        </nav>
+        <button class="lang-switch" id="langBtn" aria-label="Mudar idioma">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+    <section class="hero">
+      <div class="left">
+        <div class="badge" data-i18n="hero_badge">Empresa Digital • Bilingue</div>
+        <h1 data-i18n="hero_title">Construímos produtos digitais e automações que vendem</h1>
+        <p data-i18n="hero_text">A ERLYS Global ajuda empreendedores e empresas a transformar conhecimento em rendimento com soluções de IA, automações e formação profissional.</p>
+        <div class="cta">
+          <a href="#contact" class="btn" data-i18n="hero_cta">Fale Connosco</a>
+          <a href="#products" class="btn btn-outline" data-i18n="hero_cta2">Ver Produtos</a>
+        </div>
+      </div>
+      <div class="card right">
+        <h3 data-i18n="hero_side_title">Serviços principais</h3>
+        <ul>
+          <li data-i18n="s1">Infoprodutos prontos (e-books & cursos)</li>
+          <li data-i18n="s2">Automação de vendas e atendimento com IA</li>
+          <li data-i18n="s3">Consultoria financeira e empresarial</li>
+          <li data-i18n="s4">Ferramentas IA por assinatura</li>
+        </ul>
+        <hr style="margin:12px 0" />
+        <div style="font-size:13px;color:var(--muted)"><strong data-i18n="starting">Pronto para começar:</strong> <span style="font-weight:800">Lançamento do e-book inicial em 30 dias</span></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 data-i18n="services_title">Como podemos ajudar</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 data-i18n="svc_infp">Infoprodutos & Cursos</h3>
+          <p data-i18n="svc_infp_p">Ferramentas e metodologias para criar e vender cursos, e-books e formações digitais (package + funil).</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="svc_auto">Automação & Chatbots</h3>
+          <p data-i18n="svc_auto_p">Implementação de chatbots 24/7, atendimento por voz e fluxo de pagamentos automáticos.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="svc_cons">Consultoria Financeira</h3>
+          <p data-i18n="svc_cons_p">Planeamento financeiro, preços, projeções e gestão multi-moeda (AOA + USD + EUR).</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="svc_tools">Ferramentas IA</h3>
+          <p data-i18n="svc_tools_p">Desenvolvimento de pequenas ferramentas SaaS e assinaturas mensais para criadores.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" style="margin-top:28px">
+      <h2 data-i18n="products_title">Produtos em destaque</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>\"Mente Milionária\" - E-book</h3>
+          <p>Guia prático para mentalidade financeira e passos para criar rendimento em 6 meses.</p>
+          <a class="btn btn-outline" href="#contact" data-i18n="buy_now">Pedir Agora / Buy Now</a>
+        </div>
+        <div class="card">
+          <h3>Automação ERLYS - Starter</h3>
+          <p>Pacote de automação para pequenos negócios: chat + pagamentos + CRM.</p>
+          <a class="btn btn-outline" href="#contact" data-i18n="learn_more">Saber Mais / Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2 data-i18n="about_title">Sobre a ERLYS Global Lda</h2>
+      <div class="card">
+        <p data-i18n="about_text">ERLYS Global Lda é uma empresa digital angolana que cria produtos e serviços para ajudar pessoas e empresas a monetizar conhecimento através da tecnologia e inteligência artificial. Trabalhamos em AOA e moedas internacionais para facilitar vendas locais e internacionais.</p>
+        <p style="margin-top:8px"><strong>Responsável:</strong> Afonso António Fernando</p>
+        <p style="margin-top:6px"><strong>Email:</strong> contato@erlysglobal.com</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2 data-i18n="contact_title">Contactos</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 data-i18n="contact_office">Escritório Digital</h3>
+          <p><strong>Email:</strong> contato@erlysglobal.com</p>
+          <p><strong>WhatsApp:</strong> +244 9XX XXX XXX</p>
+          <p><strong>Moedas:</strong> Kwanzas (AOA), USD, EUR</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="contact_form">Envie uma mensagem</h3>
+          <form id="contactForm">
+            <label data-i18n="form_name">Nome / Name</label>
+            <input type="text" name="name" required />
+            <label data-i18n="form_email">Email</label>
+            <input type="email" name="email" required />
+            <label data-i18n="form_message">Mensagem / Message</label>
+            <textarea name="message" rows="5" required></textarea>
+            <button class="btn" type="submit" data-i18n="form_send">Enviar / Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <strong>ERLYS Global Lda</strong>
+        <div style="margin-top:8px;color:var(--muted)">Direitos reservados © <span id="yr"></span></div>
+      </div>
+      <div style="font-size:13px;color:var(--muted)">Links úteis: Política de Privacidade • Termos</div>
+    </div>
+  </footer>
+
+  <!-- Placeholder: Chatbot integrations (replace keys & endpoints) -->
+  <!-- 1) ChatGPT (requires backend proxy + OpenAI API key) -->
+  <script>
+    // NOTE: For production, you must create a secure backend endpoint that holds your OpenAI API key and forwards user prompts.
+    // Example fetch to your backend (replace /api/chat with your server endpoint):
+    async function chatWithOpenAI(message){
+      try {
+        const res = await fetch('/api/chat', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({message})
+        });
+        const data = await res.json();
+        return data.reply;
+      } catch(e){
+        console.error('ChatGPT proxy error', e);
+        return 'Desculpe, ocorreu um erro no serviço de IA.';
+      }
+    }
+  </script>
+
+  <!-- 2) ManyChat / WhatsApp quick-link (replace with your ManyChat/WhatsApp links) -->
+  <script>
+    // Example: open WhatsApp chat (replace phone and prefilled message)
+    function openWhatsApp(){
+      const phone = '+2449XXXXXXXX';
+      const msg = encodeURIComponent('Olá ERLYS, tenho interesse nos serviços.');
+      window.open('https://wa.me/'+phone+'?text='+msg, '_blank');
+    }
+  </script>
+
+  <!-- 3) Tidio widget integration (replace YOUR_TIDIO_ID) -->
+  <!-- Tidio script: uncomment and replace with your project id to enable -->
+  <!-- <script src="//code.tidio.co/YOUR_TIDIO_ID.js" async></script> -->
+
+  <script>
+    const texts = { pt: {nav_home:'Início',nav_services:'Serviços',nav_products:'Produtos',nav_about:'Sobre',nav_contact:'Contactos', hero_badge:'Empresa Digital • Bilingue',hero_title:'Construímos produtos digitais e automações que vendem',hero_text:'A ERLYS Global ajuda empreendedores e empresas a transformar conhecimento em rendimento com soluções de IA, automações e formação profissional.',hero_cta:'Fale Connosco',hero_cta2:'Ver Produtos',hero_side_title:'Serviços principais',starting:'Pronto para começar:', services_title:'Como podemos ajudar',svc_infp:'Infoprodutos & Cursos',svc_infp_p:'Ferramentas e metodologias para criar e vender cursos, e-books e formações digitais (package + funil).',svc_auto:'Automação & Chatbots',svc_auto_p:'Implementação de chatbots 24/7, atendimento por voz e fluxo de pagamentos automáticos.',svc_cons:'Consultoria Financeira',svc_cons_p:'Planeamento financeiro, preços, projeções e gestão multi-moeda (AOA + USD + EUR).',svc_tools:'Ferramentas IA',svc_tools_p:'Desenvolvimento de pequenas ferramentas SaaS e assinaturas mensais para criadores.', products_title:'Produtos em destaque',buy_now:'Pedir Agora / Buy Now',learn_more:'Saber Mais / Learn more', about_title:'Sobre a ERLYS Global Lda',about_text:'ERLYS Global Lda é uma empresa digital angolana que cria produtos e serviços para ajudar pessoas e empresas a monetizar conhecimento através da tecnologia e inteligência artificial. Trabalhamos em AOA e moedas internacionais para facilitar vendas locais e internacionais.', contact_title:'Contactos',contact_office:'Escritório Digital',contact_form:'Envie uma mensagem',form_name:'Nome / Name',form_email:'Email',form_message:'Mensagem / Message',form_send:'Enviar / Send'}, en: {nav_home:'Home',nav_services:'Services',nav_products:'Products',nav_about:'About',nav_contact:'Contact', hero_badge:'Digital Company • Bilingual',hero_title:'We build digital products and automations that sell',hero_text:'ERLYS Global helps entrepreneurs and companies turn knowledge into income with AI solutions, automations and professional training.',hero_cta:'Talk to us',hero_cta2:'See Products',hero_side_title:'Main services',starting:'Ready to start:', services_title:'How we can help',svc_infp:'Info products & Courses',svc_infp_p:'Tools and methods to build and sell courses, e-books and digital training (package + funnel).',svc_auto:'Automation & Chatbots',svc_auto_p:'Implementation of 24/7 chatbots, voice support and automated payment flows.',svc_cons:'Financial Consulting',svc_cons_p:'Financial planning, pricing, projections and multi-currency management (AOA + USD + EUR).',svc_tools:'AI Tools',svc_tools_p:'Development of lightweight SaaS tools and monthly subscriptions for creators.', products_title:'Featured products',buy_now:'Order Now / Buy Now',learn_more:'Learn more', about_title:'About ERLYS Global Lda',about_text:'ERLYS Global Lda is an Angolan digital company that creates products and services to help people and businesses monetize knowledge through technology and artificial intelligence. We operate in AOA and international currencies to facilitate local and international sales.', contact_title:'Contacts',contact_office:'Digital Office',contact_form:'Send a message',form_name:'Name / Nome',form_email:'Email',form_message:'Message / Mensagem',form_send:'Send / Enviar'} };
+
+    const i18nElems = document.querySelectorAll('[data-i18n]');
+    let lang = localStorage.getItem('erlys_lang') || 'pt';
+    function applyLang(){ i18nElems.forEach(el=>{ const key = el.getAttribute('data-i18n'); if(texts[lang] && texts[lang][key]) el.innerText = texts[lang][key]; }); document.documentElement.lang = (lang==='pt'?'pt':'en'); document.getElementById('langBtn').innerText = (lang==='pt'?'EN':'PT'); }
+    document.getElementById('langBtn').addEventListener('click', ()=>{ lang = (lang==='pt'?'en':'pt'); localStorage.setItem('erlys_lang', lang); applyLang(); });
+    applyLang();
+    document.getElementById('yr').innerText = new Date().getFullYear();
+    // contact form simple UX
+    document.getElementById('contactForm').addEventListener('submit', function(e){ e.preventDefault(); alert((lang==='pt')? 'Mensagem enviada — responderemos em breve!' : 'Message sent — we will respond soon!'); this.reset(); });
+  </script>
+</body>
+</html>
